@@ -1,0 +1,13 @@
+words = ["мама", "кот", "гр", "программа", "вз"]
+spisok = "аеёиоуыэюяaeiouy"
+result = {}
+
+for word in words:
+    count = 0
+    for letter in word.lower():
+        if letter in spisok:
+            count += 1
+    if count > 0:
+        result[word] = count
+
+print(result)
