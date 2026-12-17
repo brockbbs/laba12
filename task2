@@ -1,0 +1,8 @@
+VOWELS = set("аеёиоуыэюяaeiouy")
+
+def vowel_dict(words):
+    counts = {w: sum(c in VOWELS for c in w.lower()) for w in words}
+    return {w: k for w, k in counts.items() if k > 0}
+
+words = ["Молоко", "вдрызг", "Python", "стол", "ёж"]
+print(vowel_dict(words))
