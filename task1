@@ -1,0 +1,12 @@
+surname = "Коваль"
+vowels = "аеёиоуыэюя"
+
+count = 0
+for letter in surname.lower():
+    if letter in vowels:
+        count += 1
+
+task = count * 15 % 17
+
+print("Гласных:", count)     # 2
+print("Номер задачи:", task)  # 13
